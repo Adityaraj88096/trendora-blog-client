@@ -1,5 +1,5 @@
 // const API_BASE = import.meta.env.VITE_API_BASE || 'https://trendora-blog.onrender.com/'
-const API_BASE = 'https://trendora-blog.onrender.com/api'
+const API_BASE = 'https://site--trandora-blog-api--vnnrf8d6g8kf.code.run/api'
 
 export async function fetchPosts({ page = 1, limit = 9, search = '', tag = '' } = {}) {
   console.log("API", API_BASE);
